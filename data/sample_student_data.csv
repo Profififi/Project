@@ -1,0 +1,41 @@
+student_id,subject,score,semester
+S001,Mathematics,85,Fall 2024
+S001,Physics,90,Fall 2024
+S001,Chemistry,88,Fall 2024
+S001,Computer Science,92,Fall 2024
+S002,Mathematics,55,Fall 2024
+S002,Physics,60,Fall 2024
+S002,Chemistry,58,Fall 2024
+S002,Computer Science,62,Fall 2024
+S003,Mathematics,95,Fall 2024
+S003,Physics,92,Fall 2024
+S003,Chemistry,90,Fall 2024
+S003,Computer Science,94,Fall 2024
+S004,Mathematics,78,Fall 2024
+S004,Physics,82,Fall 2024
+S004,Chemistry,75,Fall 2024
+S004,Computer Science,80,Fall 2024
+S005,Mathematics,68,Fall 2024
+S005,Physics,72,Fall 2024
+S005,Chemistry,70,Fall 2024
+S005,Computer Science,75,Fall 2024
+S006,Mathematics,88,Fall 2024
+S006,Physics,85,Fall 2024
+S006,Chemistry,87,Fall 2024
+S006,Computer Science,90,Fall 2024
+S007,Mathematics,45,Fall 2024
+S007,Physics,50,Fall 2024
+S007,Chemistry,48,Fall 2024
+S007,Computer Science,52,Fall 2024
+S008,Mathematics,92,Fall 2024
+S008,Physics,88,Fall 2024
+S008,Chemistry,91,Fall 2024
+S008,Computer Science,89,Fall 2024
+S009,Mathematics,73,Fall 2024
+S009,Physics,76,Fall 2024
+S009,Chemistry,74,Fall 2024
+S009,Computer Science,78,Fall 2024
+S010,Mathematics,81,Fall 2024
+S010,Physics,84,Fall 2024
+S010,Chemistry,79,Fall 2024
+S010,Computer Science,83,Fall 2024

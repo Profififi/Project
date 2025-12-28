@@ -1,0 +1,65 @@
+{
+  "overall_stats": {
+    "mean": 77.35,
+    "median": 80.5,
+    "std_dev": 13.986348655669524,
+    "min": 45.0,
+    "max": 95.0,
+    "q1": 71.5,
+    "q3": 88.25
+  },
+  "top_performers": [
+    {
+      "student_id": "S003",
+      "score": 92.75
+    },
+    {
+      "student_id": "S008",
+      "score": 90.0
+    },
+    {
+      "student_id": "S001",
+      "score": 88.75
+    },
+    {
+      "student_id": "S006",
+      "score": 87.5
+    },
+    {
+      "student_id": "S010",
+      "score": 81.75
+    }
+  ],
+  "struggling_students": [
+    "S002",
+    "S007"
+  ],
+  "subject_difficulty": [
+    {
+      "subject": "Chemistry",
+      "avg_score": 76.0,
+      "std_dev": 14.313940369055924,
+      "count": 10
+    },
+    {
+      "subject": "Mathematics",
+      "avg_score": 76.0,
+      "std_dev": 16.145174717749782,
+      "count": 10
+    },
+    {
+      "subject": "Physics",
+      "avg_score": 77.9,
+      "std_dev": 13.69874284580726,
+      "count": 10
+    },
+    {
+      "subject": "Computer Science",
+      "avg_score": 79.5,
+      "std_dev": 13.599428092550232,
+      "count": 10
+    }
+  ],
+  "total_students": 10,
+  "total_subjects": 4
+}
